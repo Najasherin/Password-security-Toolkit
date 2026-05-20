@@ -30,3 +30,8 @@ python main.py
 ## Author
 
 Naja Sherin
+
+## Screenshots
+
+### Main GUI
+![Main GUI](https://github.com/Najasherin/Password-security-Toolkit/raw/main/screenshots/1.png)
